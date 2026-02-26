@@ -1,1 +1,2 @@
-aaaaaaaaaaaaaaaaa
+- [[戦略的インデックス]]
+- [[Bitmap Scansパフォーマンスチューニング]]
