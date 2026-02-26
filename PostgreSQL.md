@@ -1,2 +1,3 @@
 - [[戦略的インデックス]]
 - [[Bitmap Scansパフォーマンスチューニング]]
+- [[インデックス作成時に NULLS FIRST や NULLS LAST を指定]]
